@@ -82,7 +82,7 @@ main { padding: 3.5rem 0 5rem; }
 }
 .hero h1 { font-size: 2.6rem; letter-spacing: -.015em; }
 .hero h1 .native { font-size: 1.3rem; color: var(--muted); font-weight: 400; margin-left: .5rem; }
-.affil { list-style: none; padding: 0; margin: .9rem 0 1.8rem; color: var(--muted); }
+.affil { list-style: none; padding: 0; margin: .9rem 0 1.8rem; color: var(--text); }
 .affil li { line-height: 1.55; }
 .affil strong { color: var(--text); font-weight: 500; }
 .hero .lede { font-size: 1.12rem; max-width: 36rem; }
@@ -108,9 +108,9 @@ main { padding: 3.5rem 0 5rem; }
 
 .refs-label {
   font-size: .78rem; letter-spacing: .09em; text-transform: uppercase;
-  color: var(--muted); margin: 1.6rem 0 .5rem;
+  color: var(--text); margin: 1.6rem 0 .5rem;
 }
-.refs { list-style: none; padding: 0; margin: 0; font-size: .92rem; color: var(--muted); line-height: 1.5; }
+.refs { list-style: none; padding: 0; margin: 0; font-size: .92rem; color: var(--text); line-height: 1.5; }
 .refs li { margin-bottom: .55rem; padding-left: 1rem; position: relative; }
 .refs li::before { content: "–"; position: absolute; left: 0; }
 
@@ -194,3 +194,12 @@ main { padding: 3.5rem 0 5rem; }
   .site-header, .site-footer { display: none; }
   body { background: #fff; }
 }
+
+/* papers: year grouping */
+.paper .num { display: none; }
+.year-heading {
+  font-size: .85rem; font-weight: 400; letter-spacing: .12em; color: var(--accent);
+  margin: 3rem 0 1.4rem; padding-bottom: .5rem; border-bottom: 1px solid var(--rule);
+}
+.year-heading:first-child { margin-top: 0; }
+.year-heading + .paper { border-top: 0; padding-top: 0; }
